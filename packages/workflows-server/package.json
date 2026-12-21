@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.2.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "@threadle/core": "*",
     "@threadle/shared": "*",
     "@threadle/workflows-shared": "*",
@@ -21,8 +21,8 @@
     "hono": "^4.13.12"
   },
   "devDependencies": {
-    "@types/node": "^26.6.3",
-    "tsx": "^4.19.2",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.2",
     "vitest": "^4.1.11"
   }
